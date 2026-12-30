@@ -1,0 +1,4 @@
+PASS — javac compilation and execution completed with exit code 0.
+ID 70, Niklesh, Salary 202000.0
+ID 43, Nandhu, Salary 100000.0
+ID 33, Tharak, Salary 10000.0
