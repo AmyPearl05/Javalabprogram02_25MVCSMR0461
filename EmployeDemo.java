@@ -21,9 +21,9 @@ class Employee {
 
 public class EmployeDemo {
     public static void main(String[] args) {
-        Employee obj1 = new Employee(70, "Niklesh", 202000);
-        Employee obj2 = new Employee(43, "Nandhu", 100000);
-        Employee obj3 = new Employee(33, "Tharak", 10000);
+        Employee obj1 = new Employee(70, "Amy", 202000);
+        Employee obj2 = new Employee(43, "Annie", 100000);
+        Employee obj3 = new Employee(33, "Suji", 10000);
         obj1.display();
         obj2.display();
         obj3.display();
